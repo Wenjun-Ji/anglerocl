@@ -372,6 +372,8 @@ pre {
   padding: 1.5rem !important;
   font-size: 0.9rem !important;
   overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
   box-shadow: var(--shadow-sm);
 }
 
@@ -412,10 +414,6 @@ code {
 
 .copy-bibtex-btn.copied {
   background: #10b981;
-}
-
-.copy-bibtex-btn.copied .copy-text::after {
-  content: "ied!";
 }
 
 /* Scroll to Top Button */

@@ -1,6 +1,6 @@
 <div align="center">
 <h1>
-    <a href="https://arxiv.org/abs/2506.09538v2" target="_blank">
+    <a href="https://arxiv.org/abs/2506.09538" target="_blank">
         AngleRoCL: Angle-Robust Concept Learning for Physically View-Invariant T2I Adversarial Patches (NeurIPS 2025)
     </a>
 </h1>
@@ -23,7 +23,7 @@ Cutting-edge works have demonstrated that text-to-image (T2I) diffusion models c
 
 ## 💥 News 💥
 - **`24.10.2025`** | Accepted by NeurIPS 2025! 🎉
-- **`14.06.2025`** | Paper available on arXiv: [Link](https://arxiv.org/abs/2506.09538v2)
+- **`14.06.2025`** | Paper available on arXiv: [Link](https://arxiv.org/abs/2506.09538)
 
 # Getting started
 
@@ -65,7 +65,7 @@ mim install mmdet
 2. **Our Pretrained Resources** - [Google Drive](https://drive.google.com/drive/folders/1CaFqm3_LqxST0e74xxDxuMywqdDlW8Xs?usp=sharing)
    - [angle-robust.safetensors](https://drive.google.com/file/d/1avOTyBqqcrrA6TTCJD1o2CN_URtnwHwB/view?usp=drive_link) - Trained angle-robust concept embedding
    - [Generated patches](https://drive.google.com/file/d/1oS_Urh7BVLAh5HO2UFOwbHuwsqqA6cT4/view?usp=drive_link) - Pre-generated adversarial patches
-   - [Detector checkpoints](https://drive.google.com/drive/folders/1EkXVjcGJiYeZtiYqf4FAqekeJ-M3XMHi?usp=sharing) - YOLOv3/v5/v10, DETR, Faster R-CNN, RT-DETR weights
+   - [Detector checkpoints](https://drive.google.com/drive/folders/1EkXVjcGJiYeZtiYqf4FAqekeJ-M3XMHi?usp=sharing) - YOLOv3/v5/v10, DETR, Faster R-CNN weights
 
 ## Resources
 The code was tested on NVIDIA RTX 3090/4090 GPUs with 24GB VRAM.
